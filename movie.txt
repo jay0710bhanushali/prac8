@@ -1,0 +1,13 @@
+vaibhav    titanic
+vaibhav    spiderverse
+kavish     znmd
+lucky      spiderverse
+lucky      znmd
+jay        titanic
+jay        znmd
+mitesh     spiderverse
+mitesh     titanic
+sooraj     znmd
+sooraj     spiderverse
+krishna    titanic
+krishna    spiderverse
